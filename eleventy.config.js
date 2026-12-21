@@ -26,9 +26,9 @@ export default async function(eleventyConfig) {
 		.addPassthroughCopy({
 			"./public/": "/"
 		})
-		.addPassthroughCopy("./content/feed/pretty-atom-feed.xsl");
+		.addPassthroughCopy("./src/feed/pretty-atom-feed.xsl");
 
-	eleventyConfig.addWatchTarget("content/**/*.{svg,webp,png,jpeg}");
+	eleventyConfig.addWatchTarget("src/**/*.{svg,webp,png,jpeg}");
 	eleventyConfig.addBundle("css", {
 		toFileDirectory: "dist",
 	});
@@ -130,9 +130,9 @@ export const config = {
 	markdownTemplateEngine: "njk",
 	htmlTemplateEngine: "njk",
 	dir: {
-		input: "content",          // default: "."
-		includes: "../_includes",  // default: "_includes" (`input` relative)
-		data: "../_data",          // default: "_data" (`input` relative)
+		input: "src",          // default: "."
+		 // default: "_includes" (`input` relative)
+		 // default: "_data" (`input` relative)
 		output: "_site"
 	},
 };

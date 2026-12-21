@@ -4,14 +4,15 @@
   "description": "Innovation from Adam DJ Brett for ease in developing the libguide project",
   "type": "module",
   "scripts": {
-    "build": "npx @11ty/eleventy",
-    "build-nocolor": "cross-env NODE_DISABLE_COLORS=1 npx @11ty/eleventy",
-    "build-ghpages": "npx @11ty/eleventy --pathprefix=/11ty-research-guide/",
-    "start": "npx @11ty/eleventy --serve --quiet",
-    "start-ghpages": "npx @11ty/eleventy --pathprefix=/11ty-research-guide/ --serve --quiet",
-    "debug": "cross-env DEBUG=Eleventy* npx @11ty/eleventy",
-    "debugstart": "cross-env DEBUG=Eleventy* npx @11ty/eleventy --serve --quiet",
-    "benchmark": "cross-env DEBUG=Eleventy:Benchmark* npx @11ty/eleventy"
+    "build": "eleventy",
+    "build-nocolor": "cross-env NODE_DISABLE_COLORS=1 eleventy",
+    "build-ghpages": "eleventy --pathprefix=/11ty-research-guide/",
+    "start": "npm run dev",
+    "start-ghpages": "eleventy --pathprefix=/11ty-research-guide/ --serve --quiet",
+    "debug": "cross-env DEBUG=Eleventy* eleventy",
+    "debugstart": "cross-env DEBUG=Eleventy* eleventy --serve --quiet",
+    "benchmark": "cross-env DEBUG=Eleventy:Benchmark* eleventy",
+    "dev": "eleventy --quiet --serve --port=8080"
   },
   "repository": {
     "type": "git",
